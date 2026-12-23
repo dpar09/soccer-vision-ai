@@ -14,6 +14,8 @@ tests, refactors, debugging help.
 - Explain every change in plain words before making it
 - Never commit or push without my approval
 - Keep videos, data and model weights out of Git
+- Gray areas (like debugging my ML code): point out the problem
+  and explain the fix, but I make the edit unless I say otherwise.
 
 # CLAUDE.md
 
